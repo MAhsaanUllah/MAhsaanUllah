@@ -17,7 +17,7 @@
 <!-- RECENT_PROJECTS:START -->
 | Project | Tech Core | Focus & Engineering Highlights | Live / Showcase |
 | :--- | :--- | :--- | :---: |
-| 🤖 **[DispatchAI](https://github.com/MAhsaanUllah/DispatchAI)** | Agents Sdk · Cloudflare Workers · ElevenLabs | Voice-first field service dispatch demo — ElevenLabs voice agent, Cloudflare Workers (Agents SDK), n8n... | [Showcase](https://github.com/MAhsaanUllah/DispatchAI) |
+| 🤖 **[DispatchAI](https://github.com/MAhsaanUllah/DispatchAI)** | Ai Agent · Booking · Mcp | Open-source AI booking agent you run yourself: answers the phone or chat, books with a clear yes, hands tricky... | [Showcase](https://github.com/MAhsaanUllah/DispatchAI) |
 | 👁️ **[ScreenOS](https://github.com/MAhsaanUllah/ScreenOS)** | Ai · Byok · FastAPI | Open-source, self-hostable AI resume screening workspace with job-specific rubrics, evidence-backed scoring,... | [Showcase](https://github.com/MAhsaanUllah/ScreenOS) |
 | 🤖 **[TarkaBot SaaS](https://github.com/MAhsaanUllah/TarkaBot-SaaS-Showcase)** | DeepSeek · DevSecOps · FastAPI | Product code is private. This repository documents the architecture, key decisions and workflow exports. | [Live App](https://tarkabot.online) |
 <!-- RECENT_PROJECTS:END -->
