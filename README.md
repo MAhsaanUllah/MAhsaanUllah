@@ -1,5 +1,4 @@
-<!-- BANNER: replace assets/cover.png with a new image (same filename) to change the banner. README never needs editing. -->
-<img width="100%" alt="Muhammad Ahsaan Ullah — AI Systems, Agentic Apps & Python Backends" src="assets/cover.png" />
+<img width="100%" alt="Muhammad Ahsaan Ullah — AI Systems, Agentic Apps & Python Backends" src="https://github.com/user-attachments/assets/ea2d5d7f-0de3-47e7-8073-49b464410677" />
 
 <div align="center">
 <br/>
@@ -29,6 +28,9 @@
 <a href="https://github.com/MAhsaanUllah/WARAQ-AI"><img width="32%" alt="WARAQ-AI" src="assets/cards/02-WARAQ-AI.svg?v=20261202155819" /></a>
 <a href="https://github.com/MAhsaanUllah/agent_friday"><img width="32%" alt="agent_friday" src="assets/cards/03-agent_friday.svg?v=20261202155459" /></a>
 </p>
+<!-- PROJECT_CARDS:END -->
+
+<!-- PROJECT_CARDS:START -->
 <!-- PROJECT_CARDS:END -->
 
 ---
