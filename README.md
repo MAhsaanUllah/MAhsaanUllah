@@ -14,6 +14,9 @@
 <p align="center"><img width="100%" alt="Building AI agents that ship. · RAG with verifiable citations. · FastAPI backends, multi-tenant by design. · Human-in-the-loop, never blind automation. · Open to remote &amp; relocation." src="assets/typing.svg?v=1ace192a" /></p>
 <!-- TYPING:END -->
 
+<!-- TYPING:START -->
+<!-- TYPING:END -->
+
 ---
 
 ### ⚡ Recent Deployments & Latest Builds
@@ -120,7 +123,7 @@ A private-beta, multi-tenant B2B SaaS that automates restaurant operations. It i
 | Component | Technical Implementation Standard |
 | :--- | :--- |
 | **🌐 Live Sandbox** | [TarkaBot Operating System](https://tarkabot.online) |
-| **🤖 NLP Layer** | Custom Roman Urdu parser with structural fuzzy matching matrices |
+| **🤖 NLP Layer** | Custom Roman Urdu order parser with fuzzy menu-item matching |
 | **🗄️ Core Database** | Multi-tenant PostgreSQL built with strict Row Level Security (RLS) isolation |
 | **☁️ DevOps Stack** | Backend on Render, frontend on Vercel, database and auth on Supabase |
 
