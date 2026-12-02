@@ -3,7 +3,7 @@
   "groups": [
     {"name": "AI & AGENTIC", "color": "#6FF0E4", "items": ["LangGraph", "LangChain", "PyTorch", "Qdrant", "OpenCV"]},
     {"name": "BACKEND", "color": "#8DE59B", "items": ["Python", "FastAPI", "Node.js", "PostgreSQL", "REST"]},
-    {"name": "FRONTEND", "color": "#6FB8FF", "items": ["React", "Next.js", "TypeScript", "Tailwind", "WebRTC"]},
+    {"name": "FRONTEND", "color": "#6FB8FF", "items": ["React", "Next.js", "TypeScript", "Tailwind", "WebSockets"]},
     {"name": "DEVOPS & CLOUD", "color": "#C4B5FD", "items": ["Docker", "GH Actions", "Cloud Run", "Supabase", "Render"]}
   ]
 }

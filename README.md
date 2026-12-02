@@ -174,7 +174,7 @@ A Computer Science final-year project for classifying media as Real, Deepfake, o
 
 * 🔍 **[AuraScout AI](https://github.com/MAhsaanUllah/AuraScout-AI)** — Automated lead-scouting & web intelligence tool: Serper heuristic discovery, Gemini AI schema parsing, BYOK multi-LLM routing (Gemini/Groq/OpenRouter), FastAPI + SQLite.
 * 🌌 **[Project Aura](https://github.com/MAhsaanUllah/Project-Aura-Forensic-Hub)** — Forensic reasoning prototype tracking real-time reconstruction of digital artifacts, accelerated via **vLLM + ROCm™ 6.0** for AMD Instinct™ MI300X infrastructure (192GB VRAM). Built for the AMD Global Hackathon 2026.
-* 🎓 **[EduMentor Live](https://github.com/MAhsaanUllah/Edumentor-Live)** — Real-time multimodal bilingual tutor leveraging Gemini 2.0 Flash WebSockets and WebRTC bidirectional streaming for low-latency voice and screen context validation. Deployed on Google Cloud Run for the Google Gemini Live API Hackathon.
+* 🎓 **[EduMentor Live](https://github.com/MAhsaanUllah/Edumentor-Live)** — Bilingual AI tutor that captures the browser screen (WebRTC getDisplayMedia) and microphone and streams them over a WebSocket to a Gemini Live session (FastAPI, Google GenAI ADK). Built for the Google Gemini Live API Hackathon; the Cloud Run demo is offline now (credits ended).
 * 🔒 **[SentinelFix AI](https://github.com/MAhsaanUllah/SentinelFix-AI)** — Multi-agent security remediation prototype built for the GitLab AI Hackathon 2026, combining Claude 3.5 Haiku scanning loops with automated Claude 3.5 Sonnet codebase remediation agents.
 
 ### 🤖 Machine Learning & Internship Projects
@@ -191,7 +191,7 @@ A Computer Science final-year project for classifying media as Real, Deepfake, o
 ## 🛠️ Specialized Technical Stack
 
 <!-- STACK:START -->
-<img width="100%" alt="Tech stack: LangGraph, LangChain, PyTorch, Qdrant, OpenCV, Python, FastAPI, Node.js, PostgreSQL, REST, React, Next.js, TypeScript, Tailwind, WebRTC, Docker, GH Actions, Cloud Run, Supabase, Render" src="assets/stack.svg?v=876a4098" />
+<img width="100%" alt="Tech stack: LangGraph, LangChain, PyTorch, Qdrant, OpenCV, Python, FastAPI, Node.js, PostgreSQL, REST, React, Next.js, TypeScript, Tailwind, WebSockets, Docker, GH Actions, Cloud Run, Supabase, Render" src="assets/stack.svg?v=c51efaee" />
 <!-- STACK:END -->
 
 ---
