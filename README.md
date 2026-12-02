@@ -14,14 +14,6 @@
 
 ### ⚡ Recent Deployments & Latest Builds
 
-<!-- RECENT_PROJECTS:START -->
-| Project | Tech Core | Focus & Engineering Highlights | Live / Showcase |
-| :--- | :--- | :--- | :---: |
-| 👁️ **[ScreenOS](https://github.com/MAhsaanUllah/ScreenOS)** | Ai · Byok · FastAPI | Open-source, self-hostable AI resume screening workspace with job-specific rubrics, evidence-backed scoring,... | [Showcase](https://github.com/MAhsaanUllah/ScreenOS) |
-| 📄 **[Waraq AI](https://github.com/MAhsaanUllah/WARAQ-AI)** | Ai · Clerk · FastAPI | Multi-tenant RAG system with hybrid retrieval (dense + BM25, RRF), verifiable page-level citations, BYOK LLM... | [Live App](https://waraqai.netlify.app/) |
-| 🤖 **[Agent Friday](https://github.com/MAhsaanUllah/agent_friday)** | AI Agents · Desktop Automation · FastAPI | An Autonomous OS-Level Desktop Assistant powered by LangGraph and React. Features a Human-in-the-Loop (HITL)... | [Showcase](https://github.com/MAhsaanUllah/agent_friday) |
-<!-- RECENT_PROJECTS:END -->
-
 <!-- PROJECT_CARDS:START -->
 <p align="center">
 <a href="https://github.com/MAhsaanUllah/ScreenOS"><img width="32%" alt="ScreenOS" src="assets/cards/01-ScreenOS.svg?v=20261202160655" /></a>
