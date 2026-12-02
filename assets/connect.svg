@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="170" viewBox="0 0 1280 170" role="img" aria-label="Let's build something real. Pakistan, open to full-time remote and relocation.">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#123641"/><stop offset=".65" stop-color="#0A1C24"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#8DE59B" stop-opacity="0"/><stop offset=".5" stop-color="#8DE59B"/><stop offset="1" stop-color="#8DE59B" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect width="1280" height="170" rx="20"/></clipPath></defs>
+<style>
+@keyframes sweep{from{transform:translateX(-1280px)}to{transform:translateX(1280px)}}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+.sweep{animation:sweep 4s ease-in-out infinite}.dot{animation:pulse 1.8s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#c)"><rect width="1280" height="170" fill="url(#bg)"/><rect y="166" width="1280" height="4" fill="#8DE59B" opacity=".3"/><rect class="sweep" y="166" width="1280" height="4" fill="url(#shine)"/></g>
+<rect x=".75" y=".75" width="1278.5" height="168.5" rx="19.5" fill="none" stroke="#2F8F9A" stroke-width="1.5"/>
+<text x="640.0" y="86" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="48" font-weight="700" fill="#E8F7F6">Let's build <tspan fill="#6FF0E4">something real.</tspan></text>
+<circle class="dot" cx="412.0" cy="124" r="5" fill="#8DE59B"/>
+<text x="428.0" y="130" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" fill="#8DE59B">Pakistan · Open to full-time remote &amp; relocation</text>
+</svg>

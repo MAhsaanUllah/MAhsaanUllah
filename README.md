@@ -3,9 +3,9 @@
 <div align="center">
 <br/>
 
-<a href="mailto:dev.ahsaan@gmail.com"><img alt="Email" src="https://img.shields.io/badge/%20-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/mahsaanullah/"><img alt="LinkedIn" src="https://img.shields.io/badge/%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://mahsaanullah.online"><img alt="Portfolio" src="https://img.shields.io/badge/%20-0F2A33?style=for-the-badge&logo=googlechrome&logoColor=6FF0E4" /></a>
+<a href="mailto:dev.ahsaan@gmail.com"><img width="56" alt="Email" src="assets/icon-mail.svg" /></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mahsaanullah/"><img width="56" alt="LinkedIn" src="assets/icon-linkedin.svg" /></a>&nbsp;&nbsp;
+<a href="https://mahsaanullah.online"><img width="56" alt="Portfolio website" src="assets/icon-web.svg" /></a>
 
 *Building AI Systems, Agentic Applications & Python Backends*
 </div>
@@ -193,23 +193,18 @@ A Computer Science final-year project for classifying media as Real, Deepfake, o
 
 ## 🛠️ Specialized Technical Stack
 
-- **AI & Agentic Systems:** LangGraph, LangChain, PyTorch, RAG Pipelines, Vector Indices (Qdrant, Pinecone, ChromaDB), Computer Vision (OpenCV, MediaPipe).
-- **Backend Engineering:** Python, FastAPI, Node.js, PostgreSQL (RLS Design), REST APIs, Asynchronous Workflows, Connection Pooling.
-- **Frontend Core:** React 19 / 18, Next.js 14, TypeScript, Tailwind CSS, WebRTC, WebSocket Bidirectional Streaming.
-- **DevOps & Cloud:** Docker, GitHub Actions (CI), Google Cloud Run, Render, Vercel, Netlify, Supabase.
+<!-- STACK:START -->
+<img width="100%" alt="Tech stack: LangGraph, LangChain, PyTorch, Qdrant, OpenCV, Python, FastAPI, Node.js, PostgreSQL, REST, React, Next.js, TypeScript, Tailwind, WebRTC, Docker, GH Actions, Cloud Run, Supabase, Render" src="assets/stack.svg?v=876a4098" />
+<!-- STACK:END -->
 
 ---
 
 <div align="center">
 
-### 🤝 Let's Connect & Build
+<img width="100%" alt="Let's build something real" src="assets/connect.svg" />
 
-<a href="mailto:dev.ahsaan@gmail.com"><img alt="Email" src="https://img.shields.io/badge/%20-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/mahsaanullah/"><img alt="LinkedIn" src="https://img.shields.io/badge/%20-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://mahsaanullah.online"><img alt="Portfolio" src="https://img.shields.io/badge/%20-0F2A33?style=for-the-badge&logo=googlechrome&logoColor=6FF0E4" /></a>
-
-<br/>
-
-**📍 Pakistan 🇵🇰 · 🟢 Open to Full-Time Remote & Relocation Opportunities**
+<a href="mailto:dev.ahsaan@gmail.com"><img width="56" alt="Email" src="assets/icon-mail.svg" /></a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mahsaanullah/"><img width="56" alt="LinkedIn" src="assets/icon-linkedin.svg" /></a>&nbsp;&nbsp;
+<a href="https://mahsaanullah.online"><img width="56" alt="Portfolio website" src="assets/icon-web.svg" /></a>
 
 </div>
