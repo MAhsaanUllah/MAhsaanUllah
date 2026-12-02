@@ -10,6 +10,10 @@
 *Building AI Systems, Agentic Applications & Python Backends*
 </div>
 
+<!-- TYPING:START -->
+<p align="center"><img width="100%" alt="Building AI agents that ship. · RAG with verifiable citations. · FastAPI backends, multi-tenant by design. · Human-in-the-loop, never blind automation. · Open to remote &amp; relocation." src="assets/typing.svg?v=1ace192a" /></p>
+<!-- TYPING:END -->
+
 ---
 
 ### ⚡ Recent Deployments & Latest Builds

@@ -8,7 +8,9 @@ on:
     paths:
       - "scripts/generate_cards.py"
       - "scripts/generate_stack.py"
+      - "scripts/generate_typing.py"
       - "stack.json"
+      - "typing.json"
 
 permissions:
   contents: write
@@ -29,9 +31,11 @@ jobs:
         run: python scripts/generate_cards.py
       - name: Generate stack panel
         run: python scripts/generate_stack.py
+      - name: Generate typing animation
+        run: python scripts/generate_typing.py
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/cards assets/stack.svg
-          git diff --cached --quiet || (git commit -m "chore: refresh project cards and stack" && git push)
+          git add README.md assets/cards assets/stack.svg assets/typing.svg
+          git diff --cached --quiet || (git commit -m "chore: refresh project cards, stack and typing" && git push)
