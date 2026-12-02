@@ -1,4 +1,4 @@
-<img width="100%" alt="Muhammad Ahsaan Ullah — AI Systems, Agentic Apps & Python Backends" src="https://github.com/user-attachments/assets/ea2d5d7f-0de3-47e7-8073-49b464410677" />
+<img width="100%" alt="Muhammad Ahsaan Ullah — AI Systems, Agentic Apps & Python Backends" src="assets/cover.jpg" />
 
 <div align="center">
 <br/>
