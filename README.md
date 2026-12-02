@@ -30,9 +30,6 @@
 </p>
 <!-- PROJECT_CARDS:END -->
 
-<!-- PROJECT_CARDS:START -->
-<!-- PROJECT_CARDS:END -->
-
 ---
 
 ## 🛠️ About Me
