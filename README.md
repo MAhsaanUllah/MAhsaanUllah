@@ -1,4 +1,4 @@
-<img width="100%" alt="Muhammad Ahsaan Ullah — AI Systems, Agentic Apps & Python Backends" src="assets/cover.jpg" />
+<img width="100%" alt="Muhammad Ahsaan Ullah — Python backends, RAG apps and AI agents" src="assets/cover.jpg" />
 
 <div align="center">
 <br/>
@@ -7,7 +7,7 @@
 <a href="https://www.linkedin.com/in/mahsaanullah/"><img width="56" alt="LinkedIn" src="assets/icon-linkedin.svg" /></a>&nbsp;&nbsp;
 <a href="https://mahsaanullah.online"><img width="56" alt="Portfolio website" src="assets/icon-web.svg" /></a>
 
-*Building AI Systems, Agentic Applications & Python Backends*
+*Building Python backends, RAG apps and AI agents*
 </div>
 
 <!-- TYPING:START -->
