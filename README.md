@@ -55,7 +55,7 @@ A private-beta, multi-tenant B2B SaaS that automates restaurant operations. It i
 | **🌐 Live Sandbox** | [TarkaBot Operating System](https://tarkabot.online) |
 | **🤖 NLP Layer** | Custom Roman Urdu parser with structural fuzzy matching matrices |
 | **🗄️ Core Database** | Multi-tenant PostgreSQL built with strict Row Level Security (RLS) isolation |
-| **☁️ DevOps Stack** | Containerized workflow via Docker deployed across DigitalOcean, Vercel, & Supabase |
+| **☁️ DevOps Stack** | Backend on Render, frontend on Vercel, database and auth on Supabase |
 
 🔗 **[View System Codebase Showcase](https://github.com/MAhsaanUllah/TarkaBot-SaaS-Showcase)**
 
@@ -110,7 +110,7 @@ A locally deployed Windows AI agent built with LangGraph, capable of web researc
 ![React](https://img.shields.io/badge/React_19-61DAFB?style=flat&logo=react&logoColor=black)
 ![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=white)
 
-A multi-tenant RAG application designed for source-grounded document Q&A using hybrid retrieval, reranking, and verifiable citations mapping claims to real PDF page numbers and bounding-box coordinates.
+A multi-tenant RAG application designed for source-grounded document Q&A using hybrid retrieval and verifiable citations mapping claims to real PDF page numbers and bounding-box coordinates.
 
 | Component | Technical Implementation Standard |
 | :--- | :--- |
@@ -134,7 +134,7 @@ A B2B e-invoicing application designed around ZATCA-oriented compliance workflow
 
 | Layer | System Integration Architecture |
 | :--- | :--- |
-| **🌐 Live Application** | [ExportShield Enterprise Node](https://www.exportshieldpro.online) |
+| **🌐 Live Application** | [ExportShield Enterprise Node](https://exportshieldpro.online) |
 | **🤖 AI Mapping** | SmartMap AI heuristic schema analyzer powered by structured prompt boundaries |
 | **🖥️ Node Isolation** | Gold Master v1.0.4 Windows runtime binary built with node-locked hardware matching |
 | **🔐 Security Matrix** | Client-side AES schema encryption, tenant database isolation, & rate-limiting loops |
@@ -153,17 +153,16 @@ A B2B e-invoicing application designed around ZATCA-oriented compliance workflow
 ### 🤖 Machine Learning & Internship Projects
 
 * 💬 **[Customer Support Chatbot](https://github.com/MAhsaanUllah/customer-support-chatbot)** — NLP customer-support automation: GPT-2 empathetic reply generation with VADER/TextBlob sentiment detection and TF-IDF intent classification. Deployed live on Streamlit Cloud.
-* 🩺 **[MediVision AI — Disease Predictor](https://github.com/MAhsaanUllah/MediVision-AI-Disease-Predictor)** — End-to-end healthcare ML system (scikit-learn): data preprocessing → multi-model training → user-facing Streamlit application.
 * 🛡️ **[Fraud Detection ML](https://github.com/MAhsaanUllah/fraud-detection-ml)** — Final internship project: ensemble anomaly detection (Isolation Forest + K-Means) evaluated on 17.5K job applications (94.2% precision, 91.9% F1 on validation split) with an interactive Streamlit monitoring dashboard.
 
 ---
 
 ## 🛠️ Specialized Technical Stack
 
-- **AI & Agentic Systems:** LangGraph, LangChain, PyTorch, RAG Pipelines, Vector Indices (Qdrant, Pinecone, PGVector, ChromaDB), Computer Vision (OpenCV, MediaPipe).
-- **Backend Engineering:** Python, FastAPI, Node.js, PostgreSQL (RLS Design), REST APIs, Asynchronous Workflows, Connection Pooling, Redis Cache Layers.
+- **AI & Agentic Systems:** LangGraph, LangChain, PyTorch, RAG Pipelines, Vector Indices (Qdrant, Pinecone, ChromaDB), Computer Vision (OpenCV, MediaPipe).
+- **Backend Engineering:** Python, FastAPI, Node.js, PostgreSQL (RLS Design), REST APIs, Asynchronous Workflows, Connection Pooling.
 - **Frontend Core:** React 19 / 18, Next.js 14, TypeScript, Tailwind CSS, WebRTC, WebSocket Bidirectional Streaming.
-- **DevOps & Cloud:** Docker Containerization, GitHub Actions CI/CD, Google Cloud Run, DigitalOcean, Vercel, Netlify.
+- **DevOps & Cloud:** Docker, GitHub Actions (CI), Google Cloud Run, Render, Vercel, Netlify, Supabase.
 
 ---
 
