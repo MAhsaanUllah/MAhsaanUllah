@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300" role="img" aria-label="WARAQ AI: Multi-tenant RAG system with hybrid retrieval (dense + BM25, RRF), verifiable page-level citations, BYOK LLM support, and FastAPI + Qdrant backend.">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#123641"/><stop offset=".7" stop-color="#0A1C24"/></linearGradient>
-<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#8DE59B" stop-opacity="0"/><stop offset=".5" stop-color="#8DE59B"/><stop offset="1" stop-color="#8DE59B" stop-opacity="0"/></linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#6FB8FF" stop-opacity="0"/><stop offset=".5" stop-color="#6FB8FF"/><stop offset="1" stop-color="#6FB8FF" stop-opacity="0"/></linearGradient>
 <clipPath id="c"><rect width="420" height="300" rx="18"/></clipPath>
 </defs>
 <style>
@@ -15,17 +15,17 @@
 </style>
 <g clip-path="url(#c)">
 <rect width="420" height="300" fill="url(#bg)"/>
-<rect width="420" height="4" fill="#8DE59B" opacity=".35"/>
+<rect width="420" height="4" fill="#6FB8FF" opacity=".35"/>
 <rect class="sweep" width="420" height="4" fill="url(#shine)"/>
 </g>
 <rect x=".75" y=".75" width="418.5" height="298.5" rx="17.5" fill="none" stroke="#2F8F9A" stroke-width="1.5"/>
 <g class="in">
-<circle class="dot" cx="33" cy="39" r="5" fill="#8DE59B"/>
-<text x="46" y="44" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" letter-spacing=".6" fill="#8DE59B">02 · PYTHON</text>
+<circle class="dot" cx="33" cy="39" r="5" fill="#6FB8FF"/>
+<text x="46" y="44" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" letter-spacing=".6" fill="#6FB8FF">03 · PYTHON</text>
 <text x="28" y="92" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="34" font-weight="700" fill="#E8F7F6">WARAQ AI</text>
 <text x="28" y="118" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#9CC3C6">Multi-tenant RAG system with hybrid</text><text x="28" y="141" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#9CC3C6">retrieval (dense + BM25, RRF),</text><text x="28" y="164" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#9CC3C6">verifiable page-level citations, BYOK…</text>
 <rect x="28" y="206" width="42" height="28" rx="14" fill="none" stroke="#2F8F9A"/><text x="49.0" y="224.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E8F7F6">ai</text><rect x="78" y="206" width="67" height="28" rx="14" fill="none" stroke="#2F8F9A"/><text x="111.5" y="224.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E8F7F6">clerk</text><rect x="153" y="206" width="83" height="28" rx="14" fill="none" stroke="#2F8F9A"/><text x="194.5" y="224.5" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#E8F7F6">fastapi</text>
-<text x="28" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#8DE59B">★ 0 · updated Dec 2026</text>
-<text x="392" y="272" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#8DE59B">view repo →</text>
+<text x="28" y="272" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#6FB8FF">★ 0 · updated Dec 2026</text>
+<text x="392" y="272" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#6FB8FF">view repo →</text>
 </g>
 </svg>
