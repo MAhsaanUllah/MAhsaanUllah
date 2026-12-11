@@ -20,7 +20,7 @@
 
 <!-- PROJECT_CARDS:START -->
 <p align="center">
-<a href="https://github.com/MAhsaanUllah/ledgergate-ai"><img width="32%" alt="ledgergate-ai" src="assets/cards/01-ledgergate-ai.svg?v=20261209175601" /></a>
+<a href="https://github.com/MAhsaanUllah/ledgergate-ai"><img width="32%" alt="ledgergate-ai" src="assets/cards/01-ledgergate-ai.svg?v=20261210185917" /></a>
 <a href="https://github.com/MAhsaanUllah/ScreenOS"><img width="32%" alt="ScreenOS" src="assets/cards/02-ScreenOS.svg?v=20261202160655" /></a>
 <a href="https://github.com/MAhsaanUllah/WARAQ-AI"><img width="32%" alt="WARAQ-AI" src="assets/cards/03-WARAQ-AI.svg?v=20261202155819" /></a>
 </p>
